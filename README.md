@@ -1,4 +1,4 @@
-## Hi I'm Surandi a first year computer science studet at Leeds Beckett university. 👋
+## Hi I'm Surandi a first year computer science student at Leeds Beckett university. 👋
 *I am interested in programming, web designing, computing systems and cybersicurity.*
 
 <!--
